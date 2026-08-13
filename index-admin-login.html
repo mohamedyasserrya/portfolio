@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تسجيل الدخول — لوحة تحكم محمد ياسر</title>
+<link rel="icon" type="image/svg+xml" href="logoicon.svg">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css?v=2">
+</head>
+<body class="admin-body login-body">
+
+<div class="bg-layer">
+  <div class="blob blob-a"></div>
+  <div class="blob blob-b"></div>
+  <div class="grain"></div>
+</div>
+
+<main class="login-wrap">
+  <div class="login-card">
+    <div class="login-avatar-wrap">
+      <img id="loginAvatar" class="login-avatar" src="my-photo.png" alt="صورة الأدمن">
+    </div>
+    <h1 id="loginName" class="login-name">محمد ياسر</h1>
+    <p class="login-sub">لوحة تحكم الـ Portfolio — الدخول للأدمن فقط</p>
+
+    <form id="loginForm" class="login-form" autocomplete="off" novalidate>
+      <label class="field-label" for="loginPassword">كلمة المرور</label>
+      <div class="pw-field">
+        <input type="password" id="loginPassword" name="password" placeholder="أدخل كلمة المرور" required autocomplete="current-password">
+        <button type="button" class="pw-eye" id="togglePw" aria-label="إظهار/إخفاء كلمة المرور">
+          <svg class="eye-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          <svg class="eye-closed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><path d="M17.94 17.94A10.94 10.94 0 0 1 12 20c-7 0-11-8-11-8a21.8 21.8 0 0 1 5.06-6.06M9.9 4.24A10.94 10.94 0 0 1 12 4c7 0 11 8 11 8a21.8 21.8 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+        </button>
+      </div>
+
+      <p class="login-error" id="loginError" role="alert"></p>
+
+      <button type="submit" class="btn btn-solid login-submit" id="loginSubmit">
+        <span class="btn-label">دخول</span>
+        <span class="btn-spinner" aria-hidden="true"></span>
+      </button>
+    </form>
+
+    <a href="index.html" class="back-to-site">← الرجوع للموقع</a>
+  </div>
+</main>
+
+<script src="admin-auth.js"></script>
+<script>
+(function () {
+  document.addEventListener('DOMContentLoaded', async function () {
+    // لو فيه جلسة صالحة بالفعل، روح على الداشبورد على طول
+    if (isAuthenticated()) { window.location.replace('admin.html'); return; }
+
+    const acc = await ensureAdminAccount();
+    document.getElementById('loginName').textContent = acc.name || 'Admin';
+    if (acc.photo) document.getElementById('loginAvatar').src = acc.photo;
+
+    const form = document.getElementById('loginForm');
+    const pwInput = document.getElementById('loginPassword');
+    const errorEl = document.getElementById('loginError');
+    const submitBtn = document.getElementById('loginSubmit');
+    const toggleBtn = document.getElementById('togglePw');
+    const eyeOpen = toggleBtn.querySelector('.eye-open');
+    const eyeClosed = toggleBtn.querySelector('.eye-closed');
+
+    toggleBtn.addEventListener('click', function () {
+      const showing = pwInput.type === 'text';
+      pwInput.type = showing ? 'password' : 'text';
+      eyeOpen.style.display = showing ? '' : 'none';
+      eyeClosed.style.display = showing ? 'none' : '';
+    });
+
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      errorEl.textContent = '';
+      errorEl.classList.remove('show');
+      submitBtn.classList.add('loading');
+      submitBtn.disabled = true;
+
+      // تأخير بسيط لإظهار الـ Loading State بشكل واضح للمستخدم
+      await new Promise(function (r) { setTimeout(r, 450); });
+
+      const ok = await verifyPassword(pwInput.value);
+      if (ok) {
+        startSession();
+        logActivity('login', 'تم تسجيل الدخول بنجاح');
+        window.location.replace('admin.html');
+      } else {
+        submitBtn.classList.remove('loading');
+        submitBtn.disabled = false;
+        errorEl.textContent = 'كلمة المرور غير صحيحة. حاول مرة أخرى.';
+        errorEl.classList.add('show');
+        pwInput.value = '';
+        pwInput.focus();
+        form.classList.remove('shake');
+        void form.offsetWidth;
+        form.classList.add('shake');
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>

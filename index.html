@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohamed Yasser — Graphic Designer Portfolio</title>
+<link rel="icon" type="image/svg+xml" href="logoicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=9">
+</head>
+<body>
+
+<!-- ambient background -->
+<div class="bg-layer">
+  <div class="blob blob-a"></div>
+  <div class="blob blob-b"></div>
+  <div class="grain"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+</div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo">
+      <img src="logo1.png">
+    </a>
+    <nav class="nav-links">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#tools" data-i18n="nav.tools">Tools</a>
+      <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <button class="lang-switch" id="langSwitch" type="button" aria-label="Switch language">
+        <span class="lang-current">EN</span><span class="lang-sep">/</span><span class="lang-other">AR</span>
+      </button>
+      <a href="#contact" class="btn btn-solid nav-cta" data-i18n="nav.hire">Hire Me</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-copy reveal">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> <span data-i18n="hero.eyebrow">Brand & Visual Designer</span></p>
+      <h1 class="display-xl" data-i18n-html="hero.title">Meet Mohamed<br>Yasser.</h1>
+      <p class="hero-text" data-i18n="hero.text">I'm Mohamed Yasser, a graphic designer from Egypt with a passion for creativity, clean visuals, and learning something new every day. This portfolio is a collection of my journey, my ideas, and the projects I'm proud to share.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-solid" data-i18n="hero.talk">Contact Me</a>
+        <a href="#work" class="btn btn-ghost" data-i18n="hero.viewwork">View Work</a>
+      </div>
+      <div class="stat-row">
+        <div class="stat"><span class="stat-num" data-count="5">0</span><span class="stat-label" data-i18n-html="stat.years">Years<br>Experience</span></div>
+        <div class="stat"><span class="stat-num" data-count="70">0</span><span class="stat-label" data-i18n-html="stat.projects">Projects<br>Delivered</span></div>
+        <div class="stat"><span class="stat-num" data-count="18">0</span><span class="stat-label" data-i18n-html="stat.brands">Brands<br>Crafted</span></div>
+        <div class="stat"><span class="stat-num" data-count="95" data-suffix="%">0</span><span class="stat-label" data-i18n-html="stat.satisfaction">Client<br>Satisfaction</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal delay-1">
+    <div class="mock-panel">
+
+        <img src="my-photo.png" alt="Mohamed Yasser" class="hero-photo">
+
+    </div>
+</div>
+        
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-inner">
+    <div class="about-copy reveal">
+      <span class="pill" data-i18n="about.pill">Graphic Designer</span>
+      <h2 class="display-lg" data-i18n-html="about.heading">Crafting Visual<br>Stories That Matter</h2>
+      <p data-i18n="about.p1">I’m Mohamed Yasser, a Graphic Designer specializing in Brand Identity and Marketing Design, helping businesses build a strong, professional, and memorable visual presence.</p>
+      <p data-i18n="about.p2">Throughout my career, I have worked with Saudi brands, advertising agencies, and sports clubs, gaining valuable experience in creating designs tailored to different industries and marketing objectives.</p>
+      <p data-i18n="about.p3">I primarily use Adobe Photoshop and Adobe Illustrator to deliver creative, clean, and high-quality designs, with a strong focus on detail, consistency, and meeting deadlines.</p>
+      <p data-i18n="about.p4">My goal is to create designs that strengthen your brand identity, communicate your message effectively, and leave a lasting impression. I look forward to working with you and would be happy to answer any questions you may have.</p>
+      <a href="https://drive.google.com/file/d/1aeK316ZDHC6oX0OU1LXgRCxFz78xjoCF/view?usp=sharing" target="_blank" rel="noopener" class="btn btn-solid dl-btn" data-i18n="about.download">⬇ Download Resume</a>
+    </div>
+
+    <div class="about-cards reveal delay-1">
+      <div class="about-card wide">
+        <span class="about-ico">✦</span>
+        <h4 data-i18n="about.services">Services I Offer</h4>
+        <ul class="service-list">
+          <li>
+            <span class="service-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            </span>
+            <span data-i18n="about.svc1">Logo Design</span>
+          </li>
+          <li>
+            <span class="service-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+            </span>
+            <span data-i18n="about.svc2">Brand Identity Design</span>
+          </li>
+          <li>
+            <span class="service-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </span>
+            <span data-i18n="about.svc3">Company Profile Design</span>
+          </li>
+          <li>
+            <span class="service-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </span>
+            <span data-i18n="about.svc4">Social Media Design</span>
+          </li>
+          <li>
+            <span class="service-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+            </span>
+            <span data-i18n="about.svc5">Posters & Advertising Materials</span>
+          </li>
+          <li>
+            <span class="service-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </span>
+            <span data-i18n="about.svc6">Banners & Flyers</span>
+          </li>
+          <li>
+            <span class="service-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </span>
+            <span data-i18n="about.svc7">Storefront & Signage Design</span>
+          </li>
+          <li>
+            <span class="service-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </span>
+            <span data-i18n="about.svc8">Invitation & Print Design</span>
+          </li>
+          <li>
+            <span class="service-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            </span>
+            <span data-i18n="about.svc9">Print-Ready & Digital File Preparation</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS TICKER -->
+<section class="ticker-section" id="tools">
+  <p class="ticker-heading reveal" data-i18n="tools.heading">Design Stack &amp; Software</p>
+  <p class="section-sub reveal" data-i18n="tools.sub">The tools I open every single day</p>
+  <div class="tools-logos" id="toolsLogos">
+    <div class="tool-logo-box tl-left"><img src="PS.png" alt="Adobe Photoshop" class="tool-logo" loading="lazy"></div>
+    <div class="tool-logo-box tl-right"><img src="AI.png" alt="Adobe Illustrator" class="tool-logo" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- FEATURED PROJECTS -->
+<section class="work" id="work">
+  <div class="section-head">
+    <span class="pill reveal" data-i18n="work.pill">My Work</span>
+    <h2 class="display-lg reveal" data-i18n="work.heading">Featured Projects</h2>
+    <p class="section-sub reveal" data-i18n="work.sub">A selection of brand, print and digital work</p>
+  </div>
+
+  <div class="work-tabs reveal" id="workTabs"></div>
+
+  <div class="work-sections" id="carousels"></div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" aria-label="Close">&times;</button>
+  <img class="lightbox-img" src="" alt="Design preview">
+</div>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+  <div class="section-head">
+    <h2 class="display-lg reveal" data-i18n="skills.heading">Skills &amp; Software</h2>
+    <p class="section-sub reveal" data-i18n="skills.sub">A comprehensive overview of my tools and proficiency levels</p>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skill-card reveal">
+      <h3 data-i18n="skills.card1">Design Software</h3>
+      <div class="skill-item"><div class="skill-top"><span>Adobe Photoshop</span><em class="lvl lvl-expert" data-i18n="lvl.expert">Expert</em></div><div class="bar"><i style="--w:92%"></i></div></div>
+      <div class="skill-item"><div class="skill-top"><span>Adobe Illustrator</span><em class="lvl lvl-expert" data-i18n="lvl.expert">Expert</em></div><div class="bar"><i style="--w:90%"></i></div></div>
+      <div class="skill-item"><div class="skill-top"><span>Canva</span><em class="lvl lvl-expert" data-i18n="lvl.expert">Expert</em></div><div class="bar"><i style="--w:90%"></i></div></div>
+      <div class="skill-item"><div class="skill-top"><span>Adobe InDesign</span><em class="lvl lvl-advanced" data-i18n="lvl.advanced">Advanced</em></div><div class="bar"><i style="--w:78%"></i></div></div>
+    </div>
+
+    <div class="skill-card reveal">
+      <h3 data-i18n="skills.card2">Design Skills</h3>
+      <div class="skill-item"><div class="skill-top"><span data-i18n="skill.brandidentity">Brand Identity</span><em class="lvl lvl-expert" data-i18n="lvl.expert">Expert</em></div><div class="bar"><i style="--w:93%"></i></div></div>
+      <div class="skill-item"><div class="skill-top"><span data-i18n="tag.typography">Typography</span><em class="lvl lvl-inter" data-i18n="lvl.inter">Intermediate</em></div><div class="bar"><i style="--w:65%"></i></div></div>
+      <div class="skill-item"><div class="skill-top"><span data-i18n="skill.socialmedia">Social Media Design</span><em class="lvl lvl-expert" data-i18n="lvl.expert">Expert</em></div><div class="bar"><i style="--w:92%"></i></div></div>
+      <div class="skill-item"><div class="skill-top"><span data-i18n="skill.printing">Printing</span><em class="lvl lvl-expert" data-i18n="lvl.expert">Expert</em></div><div class="bar"><i style="--w:90%"></i></div></div>
+    </div>
+
+    <div class="skill-card reveal">
+      <h3 data-i18n="skills.card3">Other Skills</h3>
+      <div class="skill-item"><div class="skill-top"><span data-i18n="skill.colortheory">Color Theory</span><em class="lvl lvl-expert" data-i18n="lvl.expert">Expert</em></div><div class="bar"><i style="--w:90%"></i></div></div>
+      <div class="skill-item"><div class="skill-top"><span data-i18n="skill.clientcomm">Client Communication</span><em class="lvl lvl-advanced" data-i18n="lvl.advanced">Advanced</em></div><div class="bar"><i style="--w:84%"></i></div></div>
+      <div class="skill-item"><div class="skill-top"><span data-i18n="skill.photography">Photography</span><em class="lvl lvl-inter" data-i18n="lvl.inter">Intermediate</em></div><div class="bar"><i style="--w:58%"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / FOOTER -->
+<footer class="contact" id="contact">
+  <div class="contact-card">
+    <div class="contact-left reveal">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> <span data-i18n="contact.eyebrow">LET'S WORK TOGETHER</span></p>
+      <h2 class="display-lg contact-heading" data-i18n-html="contact.heading">Have A <span class="hl">Project</span> In Mind?</h2>
+      <p class="contact-desc" data-i18n="contact.text">I'm available for freelance work. Let's create something amazing together.</p>
+
+      <div class="contact-info-list">
+        <a href="mailto:mygh201@gmail.com" class="contact-info-row">
+          <span class="info-ico">✉</span><span>mygh201@gmail.com</span>
+        </a>
+        <a href="tel:+201023742165" class="contact-info-row">
+          <span class="info-ico">☎</span><span>+2 01023742165</span>
+        </a>
+      </div>
+
+      <div class="social-circles">
+        <a href="https://www.behance.net/mohamedmedo70" class="circle-ico" aria-label="Behance" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 3.211 3.483 3.312 4.588 2.029h3.168zm-7.686-4h4.965c-.105-1.547-1.136-2.219-2.477-2.219-1.466 0-2.277.768-2.488 2.219zm-9.574 6.988H0V5.021h6.953c5.476.081 5.58 5.444 2.72 6.906 3.461 1.26 3.577 8.061-3.207 8.061zM3.11 9.124v4.984h2.836c1.904 0 2.98-1.183 2.98-2.43 0-1.675-1.25-2.554-2.902-2.554H3.109zm2.836 10.2H3.11v-3.223h2.836c2.33 0 3.154 1.197 3.154 2.766 0 1.455-1.093 2.521-3.154 2.521z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/mohamed-yasser-827008352/" class="circle-ico" aria-label="LinkedIn" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4V9h4v1.5A6 6 0 0 1 16 8z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://www.instagram.com/mnoop.p/" class="circle-ico" aria-label="Instagram" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="https://wa.me/201023742165" class="circle-ico" aria-label="WhatsApp" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="contact-right reveal delay-1">
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <input type="text" name="name" data-i18n-placeholder="contact.form.name" placeholder="Full Name" required>
+          <input type="email" name="email" data-i18n-placeholder="contact.form.email" placeholder="Email Address" required>
+        </div>
+        <input type="tel" name="phone" data-i18n-placeholder="contact.form.phone" placeholder="Phone Number">
+        <textarea name="message" rows="5" data-i18n-placeholder="contact.form.message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn btn-solid form-submit">
+          <span data-i18n="contact.send">Send Message</span><span class="form-arrow">→</span>
+        </button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- SITE FOOTER -->
+  <div class="site-footer">
+    <div class="site-footer-grid">
+
+      <div class="footer-col footer-about">
+        <a href="#top" class="footer-logo">
+          <span class="footer-logo-mark"></span>
+          <span data-i18n="footer.name">Mohamed Yasser</span>
+        </a>
+        <p class="footer-role" data-i18n="footer.role">Graphic Designer</p>
+        <p class="footer-tagline" data-i18n="footer.tagline">Crafting brands, identities and visuals that leave a lasting impression.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title" data-i18n="footer.ql.title">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#top" data-i18n="footer.ql.home">Home</a></li>
+          <li><a href="#about" data-i18n="footer.ql.about">About</a></li>
+          <li><a href="#tools" data-i18n="footer.ql.services">Services</a></li>
+          <li><a href="#work" data-i18n="footer.ql.work">Work</a></li>
+          <li><a href="#skills" data-i18n="footer.ql.skills">Skills</a></li>
+          <li><a href="#contact" data-i18n="footer.ql.contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title" data-i18n="footer.sv.title">Services</h4>
+        <ul class="footer-links">
+          <li><a href="#contact" data-i18n="footer.sv.logo">Logo Design</a></li>
+          <li><a href="#contact" data-i18n="footer.sv.identity">Brand Identity</a></li>
+          <li><a href="#contact" data-i18n="footer.sv.social">Social Media Design</a></li>
+          <li><a href="#contact" data-i18n="footer.sv.print">Print Design</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title" data-i18n="footer.ct.title">Connect</h4>
+        <ul class="footer-social">
+          <li><a href="https://www.behance.net/mohamedmedo70" aria-label="Behance" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 3.211 3.483 3.312 4.588 2.029h3.168zm-7.686-4h4.965c-.105-1.547-1.136-2.219-2.477-2.219-1.466 0-2.277.768-2.488 2.219zm-9.574 6.988H0V5.021h6.953c5.476.081 5.58 5.444 2.72 6.906 3.461 1.26 3.577 8.061-3.207 8.061zM3.11 9.124v4.984h2.836c1.904 0 2.98-1.183 2.98-2.43 0-1.675-1.25-2.554-2.902-2.554H3.109zm2.836 10.2H3.11v-3.223h2.836c2.33 0 3.154 1.197 3.154 2.766 0 1.455-1.093 2.521-3.154 2.521z"/></svg>
+            <span>Behance</span>
+          </a></li>
+          <li><a href="https://www.linkedin.com/in/mohamed-yasser-827008352/" aria-label="LinkedIn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4V9h4v1.5A6 6 0 0 1 16 8z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            <span>LinkedIn</span>
+          </a></li>
+          <li><a href="https://www.instagram.com/mnoop.p/" aria-label="Instagram" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            <span>Instagram</span>
+          </a></li>
+          <li><a href="https://wa.me/201023742165" aria-label="WhatsApp" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            <span>WhatsApp</span>
+          </a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bar">
+      <div class="footer-bar-inner">
+        <p class="footer-copy" data-i18n="footer.copy">© 2026 All rights reserved.</p>
+        <div class="footer-bar-right">
+          <a href="admin.html" class="footer-admin">Admin</a>
+          <a href="#top" class="to-top">
+            <span data-i18n="footer.totop">Back to top</span>
+            <span class="to-top-ico" aria-hidden="true">↑</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="settings.js?v=1"></script>
+<script src="script.js?v=11"></script>
+</body>
+</html>

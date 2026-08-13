@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوحة التحكم — محمد ياسر</title>
+<link rel="icon" type="image/svg+xml" href="logoicon.svg">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css?v=2">
+</head>
+<body class="admin-body">
+
+<div class="bg-layer">
+  <div class="blob blob-a"></div>
+  <div class="blob blob-b"></div>
+  <div class="grain"></div>
+</div>
+
+<div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+<div class="dash-shell">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="row-between" style="margin-bottom:0;">
+      <div class="sidebar-profile" style="border-bottom:none;padding-bottom:0;margin-bottom:0;flex:1;">
+        <img class="sidebar-avatar" id="sbAvatar" src="my-photo.png" alt="صورة الأدمن">
+        <div>
+          <div class="sidebar-name" id="sbName">محمد ياسر</div>
+          <div class="sidebar-role">أدمن الموقع</div>
+        </div>
+      </div>
+      <button class="sidebar-close" id="sidebarClose" aria-label="إغلاق القائمة">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div style="border-bottom:1px solid var(--border-soft); margin:18px 0;"></div>
+
+    <nav class="sidebar-nav">
+      <a href="#home" class="nav-item" data-page="home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        <span>الرئيسية</span>
+      </a>
+      <a href="#analytics" class="nav-item" data-page="analytics">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+        <span>التحليلات</span>
+      </a>
+      <a href="#messages" class="nav-item" data-page="messages">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <span>الرسائل</span>
+        <span class="nav-badge" id="msgBadge" style="display:none;">0</span>
+      </a>
+      <a href="#projects" class="nav-item" data-page="projects">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        <span>المشاريع</span>
+      </a>
+      <a href="#settings" class="nav-item" data-page="settings">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        <span>الإعدادات</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <button class="logout-btn" id="logoutBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+        <span>تسجيل الخروج</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="dash-main">
+    <div class="topbar">
+      <div class="topbar-left">
+        <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <a href="index.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm view-site-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          <span>عرض الموقع</span>
+        </a>
+      </div>
+      <div class="topbar-right">
+        <span class="topbar-title" id="topbarTitle">الرئيسية</span>
+        <img class="topbar-avatar" id="topbarAvatar" src="my-photo.png" alt="">
+      </div>
+    </div>
+
+    <!-- ============ HOME ============ -->
+    <section class="page" id="page-home">
+      <h1 class="welcome-title">مرحباً، <span id="welcomeName">محمد</span> 👋</h1>
+      <p class="welcome-sub">إليك نظرة سريعة على أداء البرتفوليو الخاص بك.</p>
+
+      <div class="stat-grid" id="homeStats">
+        <div class="stat-card reveal-el">
+          <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div>
+          <div class="stat-value" id="statViews">0</div>
+          <div class="stat-label">إجمالي المشاهدات</div>
+        </div>
+        <div class="stat-card reveal-el">
+          <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div>
+          <div class="stat-value" id="statProjects">0</div>
+          <div class="stat-label">المشاريع</div>
+        </div>
+        <div class="stat-card reveal-el">
+          <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+          <div class="stat-value" id="statMessages">0</div>
+          <div class="stat-label">الرسائل الواردة</div>
+        </div>
+        <div class="stat-card reveal-el">
+          <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <div class="stat-value" id="statVisitors">0</div>
+          <div class="stat-label">الزوار (آخر 30 يوم)</div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card reveal-el">
+          <h3 class="section-title" style="font-size:1.2rem;">أفضل المشاريع أداءً</h3>
+          <p class="section-desc">الأكثر مشاهدة داخل معرض الأعمال</p>
+          <div id="bestProjectsWrap"></div>
+        </div>
+        <div class="card reveal-el">
+          <h3 class="section-title" style="font-size:1.2rem;">آخر النشاطات</h3>
+          <p class="section-desc">سجل حديث بكل تعديل تم على اللوحة</p>
+          <div class="activity-list" id="activityList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ANALYTICS ============ -->
+    <section class="page page-hidden" id="page-analytics">
+      <div class="row-between">
+        <div>
+          <h2 class="section-title">تحليلات البرتفوليو</h2>
+          <p class="section-desc" style="margin-bottom:0;">بيانات حقيقية مبنية على زيارات المتصفح المسجّلة فعليًا</p>
+        </div>
+        <div class="period-tabs" id="periodTabs">
+          <button class="period-tab" data-period="1">اليوم</button>
+          <button class="period-tab active" data-period="7">آخر 7 أيام</button>
+          <button class="period-tab" data-period="30">آخر 30 يوم</button>
+          <button class="period-tab" data-period="90">آخر 90 يوم</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 class="section-title" style="font-size:1.1rem;">Website Views</h3>
+        <div class="chart-wrap" id="viewsChart"></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3 class="section-title" style="font-size:1.1rem;">مصادر الزيارات (Traffic Sources)</h3>
+          <div class="traffic-list" id="trafficList"></div>
+        </div>
+        <div class="card">
+          <h3 class="section-title" style="font-size:1.1rem;">الأجهزة</h3>
+          <div class="traffic-list" id="deviceList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MESSAGES ============ -->
+    <section class="page page-hidden" id="page-messages">
+      <div class="row-between">
+        <div>
+          <h2 class="section-title">أحدث الرسائل</h2>
+          <p class="section-desc" style="margin-bottom:0;">الرسائل الواردة من نموذج التواصل في الموقع</p>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <div class="period-tabs" id="msgFilterTabs">
+            <button class="period-tab active" data-filter="all">الكل</button>
+            <button class="period-tab" data-filter="new">جديدة</button>
+            <button class="period-tab" data-filter="read">مقروءة</button>
+            <button class="period-tab" data-filter="replied">تم الرد</button>
+          </div>
+          <button class="btn btn-ghost btn-sm" id="openTawkBtn">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            فتح Tawk.to
+          </button>
+        </div>
+      </div>
+
+      <div class="msg-list" id="msgList"></div>
+      <div class="empty-state" id="msgEmpty" style="display:none;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <p>لا توجد رسائل حتى الآن.</p>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="page page-hidden" id="page-projects">
+      <div class="row-between">
+        <div>
+          <h2 class="section-title">المشاريع</h2>
+          <p class="section-desc" style="margin-bottom:0;">أي تعديل هنا ينعكس فورًا على الموقع — مصدر بيانات واحد مشترك</p>
+        </div>
+        <button class="btn btn-solid btn-sm" id="addProjectBtn">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          إضافة مشروع
+        </button>
+      </div>
+
+      <div class="projects-toolbar">
+        <input type="text" class="search-input" id="projectSearch" placeholder="ابحث عن مشروع...">
+        <button class="filter-chip active" data-cat="all">الكل</button>
+        <button class="filter-chip" data-cat="covers">كفرات</button>
+        <button class="filter-chip" data-cat="social">سوشيال ميديا</button>
+        <button class="filter-chip" data-cat="stories">استوري</button>
+        <button class="filter-chip" data-cat="identity">هوية بصرية</button>
+        <button class="filter-chip" data-cat="print">طباعة</button>
+      </div>
+
+      <div class="project-grid" id="projectGrid"></div>
+      <div class="empty-state" id="projectEmpty" style="display:none;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        <p>لا توجد مشاريع مطابقة. أضف مشروعك الأول.</p>
+      </div>
+    </section>
+
+    <!-- ============ SETTINGS ============ -->
+    <section class="page page-hidden" id="page-settings">
+      <h2 class="section-title">الإعدادات</h2>
+      <p class="section-desc">إدارة حساب الأدمن وربط الموقع</p>
+
+      <div class="settings-grid">
+        <div class="card">
+          <h3 class="section-title" style="font-size:1.1rem;">الملف الشخصي</h3>
+          <div class="avatar-upload">
+            <img id="settingsAvatarPreview" src="my-photo.png" alt="">
+            <div>
+              <button class="btn btn-ghost btn-sm" id="changePhotoBtn">تغيير الصورة</button>
+              <input type="file" id="photoInput" accept="image/*" style="display:none;">
+              <p class="form-hint" style="margin-top:6px;">JPG أو PNG — ستظهر في كل مكان بالموقع والداشبورد</p>
+            </div>
+          </div>
+          <form id="profileForm">
+            <div class="form-field">
+              <label for="profileName">اسم الأدمن</label>
+              <input type="text" id="profileName" required>
+            </div>
+            <button type="submit" class="btn btn-solid btn-sm">حفظ التغييرات</button>
+            <span class="success-text" id="profileSuccess" style="display:none; margin-inline-start:10px;">تم الحفظ ✓</span>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title" style="font-size:1.1rem;">تغيير كلمة المرور</h3>
+          <form id="passwordForm">
+            <div class="form-field">
+              <label for="curPassword">كلمة المرور الحالية</label>
+              <div class="pw-field"><input type="password" id="curPassword" required></div>
+            </div>
+            <div class="form-field">
+              <label for="newPassword">كلمة المرور الجديدة</label>
+              <div class="pw-field"><input type="password" id="newPassword" required></div>
+            </div>
+            <div class="form-field">
+              <label for="confirmPassword">تأكيد كلمة المرور الجديدة</label>
+              <div class="pw-field"><input type="password" id="confirmPassword" required></div>
+            </div>
+            <p class="form-error-text" id="passwordError" style="display:none;"></p>
+            <p class="success-text" id="passwordSuccess" style="display:none;">تم تغيير كلمة المرور ✓</p>
+            <button type="submit" class="btn btn-solid btn-sm" style="margin-top:6px;">تحديث كلمة المرور</button>
+          </form>
+        </div>
+
+        <div class="card" style="grid-column:1 / -1;">
+          <h3 class="section-title" style="font-size:1.1rem;">ربط الموقع (Integrations)</h3>
+          <div class="settings-note">
+            هذه القيم تُحفظ محليًا في متصفحك وتُقرأ بواسطة <code>settings.js</code> عند تحميل الموقع.
+            لا يتم تخزين أي Secret أو API Key سري هنا — روابط عامة فقط.
+          </div>
+          <form id="integrationsForm" class="form-grid">
+            <div class="form-field full">
+              <label for="formspreeInput">Formspree Endpoint</label>
+              <input type="text" id="formspreeInput" placeholder="https://formspree.io/f/xxxxxxx">
+            </div>
+            <div class="form-field full">
+              <label for="sheetInput">Google Sheet CSV URL (اختياري — Fallback فقط)</label>
+              <input type="text" id="sheetInput" placeholder="https://docs.google.com/.../pub?output=csv">
+              <span class="form-hint">يُستخدم فقط لو مفيش مشاريع محفوظة من لوحة التحكم — المشاريع المضافة هنا لها الأولوية دائمًا.</span>
+            </div>
+            <div class="form-field full">
+              <label for="tawkInput">Tawk.to Property ID</label>
+              <input type="text" id="tawkInput" placeholder="5f0a1b2c3d4e5f6a7b8c9d0e">
+            </div>
+            <div class="form-field full">
+              <button type="submit" class="btn btn-solid btn-sm">حفظ الإعدادات</button>
+              <span class="success-text" id="integrationsSuccess" style="display:none; margin-inline-start:10px;">تم الحفظ ✓ — سيُطبَّق عند إعادة تحميل الموقع</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- ============ MODALS ============ -->
+<div class="modal-backdrop" id="projectModalBackdrop">
+  <div class="modal">
+    <button class="modal-close" id="projectModalClose" aria-label="إغلاق">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <h3 class="modal-title" id="projectModalTitle">إضافة مشروع</h3>
+    <p class="modal-desc">أي مشروع تحفظه هنا يظهر مباشرة في قسم "أعمالي" بالموقع</p>
+    <form id="projectForm">
+      <input type="hidden" id="projectId">
+      <div class="form-grid">
+        <div class="form-field full">
+          <label for="projName">اسم المشروع *</label>
+          <input type="text" id="projName" required>
+        </div>
+        <div class="form-field">
+          <label for="projCategory">التصنيف *</label>
+          <select id="projCategory" required>
+            <option value="covers">كفرات</option>
+            <option value="social">سوشيال ميديا</option>
+            <option value="stories">استوري انستجرام</option>
+            <option value="identity">هوية بصرية</option>
+            <option value="print">طباعة</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="projStatus">الحالة</label>
+          <select id="projStatus">
+            <option value="published">منشور (يظهر بالموقع)</option>
+            <option value="hidden">مخفي</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="projClient">العميل</label>
+          <input type="text" id="projClient" placeholder="اختياري">
+        </div>
+        <div class="form-field">
+          <label for="projOrder">الترتيب</label>
+          <input type="number" id="projOrder" value="0">
+        </div>
+        <div class="form-field full">
+          <label for="projLink">رابط المشروع</label>
+          <input type="text" id="projLink" placeholder="https:// (اختياري)">
+        </div>
+        <div class="form-field full">
+          <label for="projDesc">الوصف</label>
+          <textarea id="projDesc" placeholder="نبذة قصيرة عن المشروع"></textarea>
+        </div>
+        <div class="form-field full">
+          <label for="projImages">روابط الصور (رابط في كل سطر أو مفصولة بفاصلة)</label>
+          <textarea id="projImages" placeholder="Projects/covers/1.png&#10;https://example.com/img2.png"></textarea>
+          <span class="form-hint">الصورة الأولى هي الغلاف. أضف رابط الصورة أو استخدم رفع صورة سريع بالأسفل.</span>
+        </div>
+        <div class="form-field full">
+          <button type="button" class="btn btn-ghost btn-sm" id="uploadImageBtn">⬆ رفع صورة وإضافتها للقائمة</button>
+          <input type="file" id="projImageFile" accept="image/*" style="display:none;">
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="projectCancelBtn">إلغاء</button>
+        <button type="submit" class="btn btn-solid" id="projectSaveBtn">حفظ المشروع</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="confirmModalBackdrop">
+  <div class="modal modal-sm">
+    <h3 class="modal-title" id="confirmModalTitle">هل أنت متأكد؟</h3>
+    <p class="modal-desc" id="confirmModalDesc">لا يمكن التراجع عن هذا الإجراء.</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="confirmCancelBtn">إلغاء</button>
+      <button class="btn btn-danger" id="confirmOkBtn">حذف</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="msgModalBackdrop">
+  <div class="modal">
+    <button class="modal-close" id="msgModalClose" aria-label="إغلاق">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <h3 class="modal-title">تفاصيل الرسالة</h3>
+    <div class="msg-detail-grid" id="msgDetailMeta"></div>
+    <div class="msg-detail-body" id="msgDetailBody"></div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="msgMarkReplied">تحديد كـ "تم الرد"</button>
+      <a class="btn btn-solid" id="msgReplyBtn" href="#">الرد عبر البريد</a>
+    </div>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toastWrap"></div>
+
+<script src="settings.js?v=1"></script>
+<script src="admin-auth.js"></script>
+<script src="admin.js?v=1"></script>
+</body>
+</html>
